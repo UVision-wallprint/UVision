@@ -1916,6 +1916,7 @@
 .u-section-6 .u-carousel-item-4 {
   margin-right: 0;
   margin-top: 0;
+  margin-bottom: 0;
 }
 
 .u-section-6 .u-over-slide-4 {
@@ -1926,6 +1927,7 @@
 .u-section-6 .u-carousel-item-5 {
   margin-right: 0;
   margin-top: 0;
+  margin-bottom: 0;
 }
 
 .u-section-6 .u-over-slide-5 {
@@ -1936,6 +1938,7 @@
 .u-section-6 .u-carousel-item-6 {
   margin-right: 0;
   margin-top: 0;
+  margin-bottom: 0;
 }
 
 .u-section-6 .u-over-slide-6 {
@@ -1946,6 +1949,7 @@
 .u-section-6 .u-carousel-item-7 {
   margin-right: 0;
   margin-top: 0;
+  margin-bottom: 0;
 }
 
 .u-section-6 .u-over-slide-7 {
@@ -1956,6 +1960,7 @@
 .u-section-6 .u-carousel-item-8 {
   margin-right: 0;
   margin-top: 0;
+  margin-bottom: 0;
 }
 
 .u-section-6 .u-over-slide-8 {
@@ -1966,6 +1971,7 @@
 .u-section-6 .u-carousel-item-9 {
   margin-right: 0;
   margin-top: 0;
+  margin-bottom: 0;
 }
 
 .u-section-6 .u-over-slide-9 {
@@ -1976,6 +1982,7 @@
 .u-section-6 .u-carousel-item-10 {
   margin-right: 0;
   margin-top: 0;
+  margin-bottom: 0;
 }
 
 .u-section-6 .u-over-slide-10 {
@@ -1986,9 +1993,21 @@
 .u-section-6 .u-carousel-item-11 {
   margin-right: 0;
   margin-top: 0;
+  margin-bottom: 0;
 }
 
 .u-section-6 .u-over-slide-11 {
+  background-image: linear-gradient(0deg, rgba(0,0,0,0.7), rgba(0,0,0,0.7));
+  padding: 30px;
+}
+
+.u-section-6 .u-carousel-item-12 {
+  margin-right: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.u-section-6 .u-over-slide-12 {
   background-image: linear-gradient(0deg, rgba(0,0,0,0.7), rgba(0,0,0,0.7));
   padding: 30px;
 }
@@ -2048,41 +2067,55 @@
   .u-section-6 .u-carousel-item-4 {
     margin-right: initial;
     margin-top: initial;
+    margin-bottom: initial;
   }
 
   .u-section-6 .u-carousel-item-5 {
     margin-right: initial;
     margin-top: initial;
+    margin-bottom: initial;
   }
 
   .u-section-6 .u-carousel-item-6 {
     margin-right: initial;
     margin-top: initial;
+    margin-bottom: initial;
   }
 
   .u-section-6 .u-carousel-item-7 {
     margin-right: initial;
     margin-top: initial;
+    margin-bottom: initial;
   }
 
   .u-section-6 .u-carousel-item-8 {
     margin-right: initial;
     margin-top: initial;
+    margin-bottom: initial;
   }
 
   .u-section-6 .u-carousel-item-9 {
     margin-right: initial;
     margin-top: initial;
+    margin-bottom: initial;
   }
 
   .u-section-6 .u-carousel-item-10 {
     margin-right: initial;
     margin-top: initial;
+    margin-bottom: initial;
   }
 
   .u-section-6 .u-carousel-item-11 {
     margin-right: initial;
     margin-top: initial;
+    margin-bottom: initial;
+  }
+
+  .u-section-6 .u-carousel-item-12 {
+    margin-right: initial;
+    margin-top: initial;
+    margin-bottom: initial;
   }
 
   .u-section-6 .u-carousel-control-1 {
@@ -2130,7 +2163,7 @@
 
 @media (max-width: 767px) {
   .u-section-6 .u-group-1 {
-    min-height: 414px;
+    min-height: 425px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
@@ -2146,7 +2179,7 @@
   }
 
   .u-section-6 .u-gallery-1 {
-    height: 230px;
+    height: 200px;
     width: 540px;
     margin-top: 25px;
   }
@@ -2162,7 +2195,7 @@
 
 @media (max-width: 575px) {
   .u-section-6 .u-group-1 {
-    min-height: 385px;
+    min-height: 409px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
@@ -2187,7 +2220,7 @@
   }
 
   .u-section-6 .u-gallery-1 {
-    height: 165px;
+    height: 180px;
     width: 100%;
   }
 
