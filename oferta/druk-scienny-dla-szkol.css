@@ -1314,12 +1314,13 @@
 
 @media (max-width: 575px) {
    .u-section-10 {
-    min-height: 167px;
+    min-height: 0;
   }
 
   .u-section-10 .u-group-1 {
     min-height: 155px;
     margin-top: 0;
+    margin-bottom: 0;
     width: auto;
     margin-right: initial;
     margin-left: initial;
