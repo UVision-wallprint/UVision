@@ -783,7 +783,14 @@
 
 @media (max-width: 767px) {
    .u-section-3 {
-    min-height: 817px;
+    min-height: 837px;
+  }
+
+  .u-section-3 .u-layout-wrap-1 {
+    margin-bottom: 20px;
+    width: auto;
+    margin-right: initial;
+    margin-left: initial;
   }
 
   .u-section-3 .u-layout-cell-1 {
@@ -1388,7 +1395,14 @@
 
 @media (max-width: 767px) {
    .u-section-6 {
-    min-height: 778px;
+    min-height: 798px;
+  }
+
+  .u-section-6 .u-layout-wrap-1 {
+    margin-bottom: 20px;
+    width: auto;
+    margin-right: initial;
+    margin-left: initial;
   }
 
   .u-section-6 .u-layout-cell-1 {
@@ -1413,7 +1427,7 @@
   }
 
   .u-section-6 .u-layout-cell-2 {
-    min-height: 551px;
+    min-height: 547px;
   }
 
   .u-section-6 .u-container-layout-2 {
@@ -1661,7 +1675,14 @@
 
 @media (max-width: 767px) {
    .u-section-7 {
-    min-height: 817px;
+    min-height: 837px;
+  }
+
+  .u-section-7 .u-layout-wrap-1 {
+    margin-bottom: 20px;
+    width: auto;
+    margin-right: initial;
+    margin-left: initial;
   }
 
   .u-section-7 .u-layout-cell-1 {
@@ -1673,7 +1694,7 @@
   }
 
   .u-section-7 .u-layout-cell-2 {
-    min-height: 494px;
+    min-height: 650px;
   }
 
   .u-section-7 .u-container-layout-2 {
@@ -2166,7 +2187,7 @@
   }
 
   .u-section-11 .u-layout-cell-1 {
-    min-height: 622px;
+    min-height: 609px;
   }
 
   .u-section-11 .u-container-layout-1 {
@@ -2414,11 +2435,11 @@
 
 @media (max-width: 767px) {
    .u-section-12 {
-    min-height: 0;
+    min-height: 20px;
   }
 
   .u-section-12 .u-layout-wrap-1 {
-    margin-bottom: 0;
+    margin-bottom: 20px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
@@ -2829,11 +2850,11 @@
 
 @media (max-width: 767px) {
    .u-section-14 {
-    min-height: 1545px;
+    min-height: 1538px;
   }
 
   .u-section-14 .u-layout-wrap-1 {
-    margin-bottom: 24px;
+    margin-bottom: 35px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
