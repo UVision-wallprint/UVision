@@ -853,12 +853,16 @@
   }
 
   .u-section-3 .u-layout-cell-2 {
-    min-height: 404px;
+    min-height: 395px;
   }
 
   .u-section-3 .u-image-1 {
     object-position: 50% 48.55%;
     height: 350px;
+  }
+
+  .u-section-3 .u-layout-cell-3 {
+    min-height: 220px;
   }
 
   .u-section-3 .u-text-2 {
@@ -2236,11 +2240,12 @@
 
 @media (max-width: 575px) {
    .u-section-11 {
-    min-height: 803px;
+    min-height: 19px;
   }
 
   .u-section-11 .u-layout-wrap-1 {
-    margin-bottom: 29px;
+    margin-top: 1px;
+    margin-bottom: 20px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
