@@ -3253,12 +3253,12 @@
 
 @media (max-width: 575px) {
    .u-section-16 {
-    min-height: 19px;
+    min-height: 0;
   }
 
   .u-section-16 .u-layout-wrap-1 {
     margin-top: 1px;
-    margin-bottom: 20px;
+    margin-bottom: 1px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
@@ -3283,6 +3283,11 @@
 
   .u-section-16 .u-layout-cell-3 {
     min-height: 331px;
+  }
+
+  .u-section-16 .u-container-layout-3 {
+    padding-top: 0;
+    padding-bottom: 20px;
   }
 
   .u-section-16 .u-image-2 {
