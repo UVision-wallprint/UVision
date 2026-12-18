@@ -1685,7 +1685,14 @@
 
 @media (max-width: 767px) {
    .u-section-8 {
-    min-height: 798px;
+    min-height: 818px;
+  }
+
+  .u-section-8 .u-layout-wrap-1 {
+    margin-bottom: 20px;
+    width: auto;
+    margin-right: initial;
+    margin-left: initial;
   }
 
   .u-section-8 .u-layout-cell-1 {
@@ -1736,11 +1743,12 @@
 
 @media (max-width: 575px) {
    .u-section-8 {
-    min-height: 1263px;
+    min-height: 10px;
   }
 
   .u-section-8 .u-layout-wrap-1 {
     margin-top: 0;
+    margin-bottom: 10px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
@@ -1765,6 +1773,10 @@
 
   .u-section-8 .u-layout-cell-3 {
     min-height: 331px;
+  }
+
+  .u-section-8 .u-container-layout-3 {
+    padding-top: 0;
   }
 
   .u-section-8 .u-image-2 {
