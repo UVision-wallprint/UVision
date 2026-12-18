@@ -465,10 +465,6 @@
     order: 1;
   }
 
-  .u-section-2 .u-container-layout-2 {
-    padding-bottom: 0;
-  }
-
   .u-section-2 .u-image-1 {
     height: 350px;
     width: 100%;
@@ -751,15 +747,17 @@
 @media (max-width: 575px) {
   .u-section-3 .u-layout-wrap-1 {
     width: 100%;
+    margin-top: 0;
     margin-left: 0;
     margin-right: 0;
   }
 
   .u-section-3 .u-layout-cell-1 {
-    min-height: 100px;
+    min-height: 268px;
   }
 
   .u-section-3 .u-container-layout-1 {
+    padding-top: 0;
     padding-bottom: 15px;
   }
 

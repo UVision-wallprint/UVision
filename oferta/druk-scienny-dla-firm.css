@@ -809,16 +809,20 @@
 
 @media (max-width: 575px) {
    .u-section-5 {
-    min-height: 348px;
+    min-height: 0;
   }
 
   .u-section-5 .u-group-1 {
-    min-height: 348px;
+    min-height: 328px;
     margin-top: 0;
     margin-bottom: 0;
     width: auto;
     margin-right: initial;
     margin-left: initial;
+  }
+
+  .u-section-5 .u-container-layout-1 {
+    padding-top: 0;
   }
 
   .u-section-5 .u-image-1 {
@@ -1008,15 +1012,14 @@
 
 @media (max-width: 575px) {
    .u-section-7 {
-    min-height: 365px;
+    min-height: 290px;
   }
 
   .u-section-7 .u-gallery-1 {
-    height: 325px;
-    margin-bottom: 10px;
-    width: auto;
-    margin-right: initial;
-    margin-left: initial;
+    height: 250px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
   }
 } .u-section-8 {
   --color-var: #0f0f0f;
@@ -1066,10 +1069,11 @@
 
 @media (max-width: 991px) {
    .u-section-8 {
-    min-height: 147px;
+    min-height: 166px;
   }
 
   .u-section-8 .u-group-1 {
+    margin-top: 20px;
     margin-bottom: 30px;
     margin-right: initial;
     margin-left: initial;
@@ -1094,11 +1098,16 @@
   }
 
   .u-section-8 .u-group-1 {
-    min-height: 152px;
+    min-height: 153px;
+    margin-top: 0;
     margin-bottom: -1px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
+  }
+
+  .u-section-8 .u-text-1 {
+    width: auto;
   }
 } .u-section-9 {
   --color-var: #0f0f0f;
