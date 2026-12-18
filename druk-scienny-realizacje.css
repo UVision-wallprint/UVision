@@ -1301,10 +1301,10 @@
 
   .u-section-5 .u-gallery-1 {
     width: 100%;
-    margin-bottom: 10px;
+    height: 10000px;
     margin-left: auto;
     margin-right: auto;
-    height: 8054px;
+    margin-bottom: 10px;
   }
 
   .u-section-5 .u-back-image-2 {
@@ -1316,14 +1316,14 @@
   }
 
   .u-section-5 .u-back-image-23 {
-    object-position: 50% 70.05%;
+    object-position: 50% 52.11%;
   }
 } .u-section-6 {
   min-height: 612px;
 }
 
 .u-section-6 .u-gallery-1 {
-  height: 592px;
+  height: 600px;
   width: 1140px;
   margin: 0 auto 20px;
 }
@@ -1377,7 +1377,7 @@
 
   .u-section-6 .u-gallery-1 {
     width: 1000px;
-    height: 488px;
+    height: 495px;
   }
 
   .u-section-6 .u-gallery-inner-1 {
@@ -1394,7 +1394,7 @@
 
   .u-section-6 .u-gallery-1 {
     margin-bottom: 30px;
-    height: 841px;
+    height: 853px;
     margin-right: initial;
     margin-left: initial;
     width: auto;
@@ -1414,7 +1414,7 @@
 
   .u-section-6 .u-gallery-1 {
     margin-bottom: 24px;
-    height: 2523px;
+    height: 2559px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
@@ -1432,10 +1432,10 @@
 
   .u-section-6 .u-gallery-1 {
     width: 100%;
-    margin-bottom: 20px;
+    height: 2000px;
     margin-left: auto;
     margin-right: auto;
-    height: 1589px;
+    margin-bottom: 20px;
   }
 
   .u-section-6 .u-back-image-2 {
@@ -2253,14 +2253,13 @@
 
 @media (max-width: 575px) {
    .u-section-11 {
-    min-height: 1631px;
+    min-height: 2000px;
   }
 
   .u-section-11 .u-gallery-1 {
     width: 100%;
     height: 2000px;
-    margin-left: auto;
-    margin-right: auto;
+    margin: 10px auto;
   }
 
   .u-section-11 .u-back-image-2 {
@@ -2798,7 +2797,7 @@
 }
 
 .u-section-15 .u-gallery-1 {
-  height: 1515px;
+  height: 1500px;
   width: 1140px;
   margin: 20px auto;
 }
@@ -2932,7 +2931,7 @@
 
   .u-section-15 .u-gallery-1 {
     width: 1000px;
-    height: 1249px;
+    height: 1237px;
   }
 
   .u-section-15 .u-gallery-inner-1 {
@@ -2949,7 +2948,7 @@
 
   .u-section-15 .u-gallery-1 {
     margin-bottom: 30px;
-    height: 2296px;
+    height: 2274px;
     margin-right: initial;
     margin-left: initial;
     width: auto;
@@ -2969,7 +2968,7 @@
 
   .u-section-15 .u-gallery-1 {
     margin-bottom: 24px;
-    height: 6458px;
+    height: 6396px;
     width: auto;
     margin-right: initial;
     margin-left: initial;
@@ -2995,10 +2994,10 @@
 
   .u-section-15 .u-gallery-1 {
     width: 100%;
+    height: 5000px;
+    margin-bottom: 20px;
     margin-left: auto;
     margin-right: auto;
-    margin-bottom: 20px;
-    height: 4066px;
   }
 
   .u-section-15 .u-back-image-2 {
@@ -3006,7 +3005,15 @@
   }
 
   .u-section-15 .u-back-image-3 {
-    object-position: 50% 72.58%;
+    object-position: 50% 56.67%;
+  }
+
+  .u-section-15 .u-back-image-8 {
+    object-position: 50% 49.2%;
+  }
+
+  .u-section-15 .u-back-image-9 {
+    object-position: 50% 36.15%;
   }
 
   .u-section-15 .u-back-image-14 {

@@ -977,7 +977,7 @@
 
 .u-section-3 .u-image-1 {
   height: 476px;
-  object-position: 52.54% 94.7%;
+  object-position: 52.54% 26.74%;
   box-shadow: 5px 5px 20px 0 rgba(0,0,0,0.4);
   width: 563px;
   --radius: 50px;
@@ -1144,6 +1144,7 @@
   }
 
   .u-section-3 .u-image-1 {
+    object-position: 15.7% 31.73%;
     height: 300px;
     margin-top: -1px;
   }
